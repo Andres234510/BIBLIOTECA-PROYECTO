@@ -3,17 +3,17 @@ package co.edu.uniquindio.biblioteca_proyecto.controller;
 import co.edu.uniquindio.biblioteca_proyecto.model.Libro;
 import co.edu.uniquindio.biblioteca_proyecto.model.Prestamo;
 import co.edu.uniquindio.biblioteca_proyecto.model.Usuario;
-import co.edu.uniquindio.biblioteca_proyecto.service.BibliotecaService;
+import co.edu.uniquindio.biblioteca_proyecto.service.BibliotecaServices;
 import javafx.scene.control.Alert;
 import javafx.scene.control.TextInputDialog;
 
 import java.util.Optional;
 
 public class BibliotecaController {
-    private BibliotecaService service;
+    private BibliotecaServices service;
 
     public BibliotecaController() {
-        this.service = new BibliotecaService();
+        this.service = new BibliotecaServices();
     }
 
     public void mostrarGestionLibros() {
@@ -78,5 +78,9 @@ public class BibliotecaController {
         alert.setContentText("Se registró el préstamo de '" + libro.getTitulo() +
                 "' al usuario '" + usuario.getNombre() + "'.");
         alert.showAndWait();
+    }
+
+    public BibliotecaServices getService() {
+        return null;
     }
 }

@@ -2,6 +2,8 @@ package co.edu.uniquindio.biblioteca_proyecto.model;
 
 public abstract class Empleado {
     protected String nombre;
+
+
     protected String idEmpleado;
 
     public Empleado(String nombre, String idEmpleado) {
@@ -16,6 +18,15 @@ public abstract class Empleado {
     public String getIdEmpleado() {
         return idEmpleado;
     }
+
+    public void setIdEmpleado(String idEmpleado) {
+        this.idEmpleado = idEmpleado;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
 
     public abstract String getRol();
 }

@@ -3,17 +3,17 @@ package co.edu.uniquindio.biblioteca_proyecto.controller;
 import co.edu.uniquindio.biblioteca_proyecto.model.Libro;
 import co.edu.uniquindio.biblioteca_proyecto.model.Prestamo;
 import co.edu.uniquindio.biblioteca_proyecto.model.Usuario;
-import co.edu.uniquindio.biblioteca_proyecto.service.BibliotecaService;
+import co.edu.uniquindio.biblioteca_proyecto.service.BibliotecaServices;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 
 import java.time.LocalDate;
 
 public class PrestamoController {
-    private BibliotecaService service;
+    private BibliotecaServices service;
     private ObservableList<Prestamo> prestamosObservable;
 
-    public PrestamoController(BibliotecaService service) {
+    public PrestamoController(BibliotecaServices service) {
         this.service = service;
         this.prestamosObservable = FXCollections.observableArrayList(service.getPrestamos());
     }

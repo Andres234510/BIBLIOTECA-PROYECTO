@@ -4,13 +4,13 @@ import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 
 import co.edu.uniquindio.biblioteca_proyecto.model.Libro;
-import co.edu.uniquindio.biblioteca_proyecto.service.BibliotecaService;
+import co.edu.uniquindio.biblioteca_proyecto.service.BibliotecaServices;
 
 public class LibroController {
-    private BibliotecaService service;
+    private BibliotecaServices service;
     private ObservableList<Libro> librosObservable;
 
-    public LibroController(BibliotecaService service) {
+    public LibroController(BibliotecaServices service) {
         this.service = service;
         this.librosObservable = FXCollections.observableArrayList(service.getLibros());
     }

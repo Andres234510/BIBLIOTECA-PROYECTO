@@ -1,15 +1,15 @@
 package co.edu.uniquindio.biblioteca_proyecto.controller;
 
 import co.edu.uniquindio.biblioteca_proyecto.model.Usuario;
-import co.edu.uniquindio.biblioteca_proyecto.service.BibliotecaService;
+import co.edu.uniquindio.biblioteca_proyecto.service.BibliotecaServices;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 
 public class UsuarioController {
-    private BibliotecaService service;
+    private BibliotecaServices service;
     private ObservableList<Usuario> usuariosObservable;
 
-    public UsuarioController(BibliotecaService service) {
+    public UsuarioController(BibliotecaServices service) {
         this.service = service;
         this.usuariosObservable = FXCollections.observableArrayList(service.getUsuarios());
     }

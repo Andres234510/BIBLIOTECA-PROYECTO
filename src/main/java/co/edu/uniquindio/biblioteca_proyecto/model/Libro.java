@@ -6,6 +6,8 @@ public class Libro {
     private String isbn;
     private boolean disponible;
 
+
+
     public Libro(String titulo, String autor, String isbn) {
         this.titulo = titulo;
         this.autor = autor;
@@ -13,27 +15,33 @@ public class Libro {
         this.disponible = true;
     }
 
-    public String getTitulo() {
-        return titulo;
+    public String getTitulo() { return titulo; }
+    public boolean isDisponible() { return disponible; }
+    public void setDisponible(boolean disponible) { this.disponible = disponible; }
+
+    public void prestar() {
+    }
+
+    public void devolver() {
     }
 
     public String getAutor() {
-        return autor;
+        return "";
     }
 
     public String getIsbn() {
         return isbn;
     }
 
-    public boolean isDisponible() {
-        return disponible;
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
     }
 
-    public void prestar() {
-        this.disponible = false;
+    public void setAutor(String autor) {
+        this.autor = autor;
     }
 
-    public void devolver() {
-        this.disponible = true;
+    public void setIsbn(String isbn) {
+        this.isbn = isbn;
     }
 }
