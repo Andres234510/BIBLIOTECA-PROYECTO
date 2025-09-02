@@ -18,7 +18,8 @@ public class Prestamo {
         usuario.agregarPrestamo(this);
     }
 
-    public Prestamo(Libro libroAsociado, Usuario usuarioAsociado, Bibliotecario bibliotecario) {
+    public Prestamo(Libro libroAsociado, Usuario usuarioAsociado,
+                    Bibliotecario bibliotecario) {
     }
 
     public Libro getLibroAsociado() {

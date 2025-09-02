@@ -19,15 +19,14 @@ public class Bibliotecario extends Empleado implements IGestionInventario {
 
     @Override
     public void agregarLibro(Libro libro) {
-
     }
 
     @Override
     public void eliminarLibro(Libro libro) {
-
     }
 
     public void gestionarPrestamo(Prestamo prestamo) {
-        System.out.println("Gestionando préstamo de: " + prestamo.getLibroAsociado().getTitulo());
+        System.out.println("Gestionando préstamo de: "
+                + prestamo.getLibroAsociado().getTitulo());
     }
 }

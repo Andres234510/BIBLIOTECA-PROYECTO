@@ -17,7 +17,13 @@ public class Biblioteca {
         bibliotecarios = new ArrayList<>();
     }
 
-    public void agregarLibro(Libro libro) { libros.add(libro); }
-    public void agregarUsuario(Usuario usuario) { usuarios.add(usuario); }
-    public void registrarPrestamo(Prestamo prestamo) { prestamos.add(prestamo); }
+    public void agregarLibro(Libro libro) {
+        libros.add(libro);
+    }
+    public void agregarUsuario(Usuario usuario) {
+        usuarios.add(usuario);
+    }
+    public void registrarPrestamo(Prestamo prestamo) {
+        prestamos.add(prestamo);
+    }
 }
